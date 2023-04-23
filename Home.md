@@ -8,26 +8,26 @@ that allows you to create a small online shop with sales,payment, shipping, ware
 ### Domains and Context
 
 - **Sales**
-    - manage products for sale
-    - categorize a product
-    - update a product
-    - change a product price
-    - manage user carts
-    - manage order rules such as time and discount
+  - manage products for sale
+  - categorize a product
+  - update a product
+  - change a product price
+  - manage user carts
+  - manage order rules such as time and discount
 
 - **Warehouse**
-    - manage goods quantity
-    - packing the orders
+  - manage goods quantity
+  - packing the orders
 
 - **Payment**
-    - manage payments
+  - manage payments
 
 - **Shipping**
-    - dispatch the orders
+  - dispatch the orders
 
 - **User**
-    - manage users
-    - manage user rules
+  - manage users
+  - manage user rules
 
 ### Event Workflow
 
@@ -35,9 +35,9 @@ The communication among all domains is implemented via events and handled with s
 
 
 - **Sales**
-    - Cart
-    - Catalog
-    - Order
+  - Cart
+  - Catalog
+  - Order
 
 ### Cart
 
@@ -55,8 +55,8 @@ the service that handles the orders then sends event to Payment service
 
 
 - **Warehouse**
-    - stock
-    - packing
+  - stock
+  - packing
 
 ### stock
 
@@ -69,8 +69,8 @@ the publish an event to sales for pack ready status
 
 
 - **Payment**
-    - Payment
-    - Contradiction
+  - Payment
+  - Contradiction
 
 ### payment
 
@@ -96,3 +96,7 @@ Service Requirement: mysql or another rdbms database
 in the docker folder, I created a sample of service that you want to start the program,
 and you can run it with installation the docker and run with
 docker compose up command
+
+
+### Swagger
+in the swagger folder, we can detect the documents of our end points 
